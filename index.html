@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulse - Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <section class="screen" id="welcome-screen">
+        <div class="welcome-container">
+            <h1 class="main-title">Bem Vindo a Pulse</h1>
+            
+            <div class="welcome-content">
+                <div class="auth-buttons">
+                    <a href="#register-screen" class="btn btn-light">Cadastro</a>
+                    <a href="#login-screen" class="btn btn-light">Login</a>
+                    <a href="#" class="forgot-password">Esqueceu a senha.</a>
+                </div>
+                
+                <div class="logo-side">
+                    <svg class="logo-pulse" viewBox="0 0 100 50">
+                        <polygon points="10,25 90,5 65,25 90,45" fill="#fff"/>
+                    </svg>
+                    <h2 class="logo-text">PULSE</h2>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="screen id-bg-curves" id="register-screen">
+        <div class="form-container">
+            <h2 class="section-title">Cadastro</h2>
+            <form>
+                <div class="input-group">
+                    <label>Nome</label>
+                    <input type="text" required>
+                </div>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+                <div class="input-group">
+                    <label>Telefone</label>
+                    <input type="tel" required>
+                </div>
+                <div class="input-group">
+                    <label>Criar senha</label>
+                    <input type="password" required>
+                </div>
+                <button type="submit" class="btn-submit">Continuar</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="screen id-bg-curves" id="login-screen">
+        <div class="form-container">
+            <h2 class="section-title">Login</h2>
+            <form>
+                <div class="input-group">
+                    <label>Email</label>
+                    <input type="email" required>
+                </div>
+                <div class="input-group">
+                    <label>Senha</label>
+                    <input type="password" required>
+                </div>
+                <div class="input-group">
+                    <label>Confirmar senha</label>
+                    <input type="password" required>
+                </div>
+                <button type="submit" class="btn-submit">Continuar</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="screen" id="store-screen">
+        <div class="store-container">
+            <header class="store-header">
+                <div class="search-bar">
+                    <input type="text" placeholder="Pesquisar">
+                </div>
+                <div class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+            </header>
+
+            <div class="product-section">
+                <h3 class="shelf-title">Categorias</h3>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="img-placeholder"><img src="https://placehold.co/150x180/222/fff?text=Brasil" alt="Camisa"></div>
+                    </div>
+                    <div class="product-card">
+                        <div class="img-placeholder"><img src="https://placehold.co/150x180/222/fff?text=Atlético" alt="Camisa"></div>
+                    </div>
+                    <div class="product-card">
+                        <div class="img-placeholder"><img src="https://placehold.co/150x180/222/fff?text=Bahia" alt="Camisa"></div>
+                    </div>
+                    <div class="product-card">
+                        <div class="img-placeholder"><img src="https://placehold.co/150x180/222/fff?text=Barcelona" alt="Camisa"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-section">
+                <h3 class="shelf-title">Mais vendidos</h3>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="img-placeholder"><img src="https://placehold.co/150x180/222/fff?text=Santos" alt="Camisa"></div>
+                    </div>
+                    <div class="product-card">
+                        <div class="img-placeholder"><img src="https://placehold.co/150x180/222/fff?text=Corinthians" alt="Camisa"></div>
+                    </div>
+                    <div class="product-card">
+                        <div class="img-placeholder"><img src="https://placehold.co/150x180/222/fff?text=Palmeiras" alt="Camisa"></div>
+                    </div>
+                    <div class="product-card">
+                        <div class="img-placeholder"><img src="https://placehold.co/150x180/222/fff?text=São+Paulo" alt="Camisa"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
